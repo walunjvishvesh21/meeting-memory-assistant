@@ -350,3 +350,41 @@ exceeded = sum(count > 512 for count in token_counts)
 
 print("Chunks exceeding 512 tokens:", exceeded)
 print("Chunks within limit:", len(token_counts) - exceeded)
+
+
+from sentence_transformers import SentenceTransformer
+
+# Load BGE-small embedding model
+model = SentenceTransformer("BAAI/bge-small-en-v1.5")
+
+print("BGE-small model loaded successfully!")
+import numpy as np
+# Verify saved embeddings
+saved_embeddings = np.load("processed/embeddings.npy")
+
+print("\nVerification:")
+print("Shape:", saved_embeddings.shape)
+print("Data type:", saved_embeddings.dtype)
+print("First vector:", saved_embeddings[0][:5])
+
+
+print("\nFirst specific question annotation:")
+print(meetings[0]["specific_query_list"][0])
+
+print("\nFirst 5 specific question annotations:")
+
+for question in meetings[0]["specific_query_list"][:5]:
+    print("\nQuestion:", question["query"])
+    print("Relevant spans:", question["relevant_text_span"])
+
+    print("\nChecking transcript span:")
+
+for i in range(27, 37):
+    entry = meetings[0]["meeting_transcripts"][i]
+    print(f"Index {i}: {entry['speaker']} - {entry['content']}")
+
+print("\nChecking second relevant span:")
+
+for i in range(213, 238):
+    entry = meetings[0]["meeting_transcripts"][i]
+    print(f"Index {i}: {entry['speaker']} - {entry['content']}")

@@ -1,0 +1,716 @@
+[
+    {
+        "question": "What is an ear-plug microphone?",
+        "generated_answer": "**Answer**\n\nAn *ear‑plug microphone* is a small, wired microphone that is worn in the ear (like an ear‑plug). In the meeting it was described as:\n\n* “It’s the ear‑plug mike.” – Grad F (meeting 1, entries 1‑21)  \n* “It’s wired.” – Grad G (meeting 1, entries 1‑21)  \n* “It’s old‑school.” – Grad D (meeting 1, entries 1‑21)  \n* “The signal level is OK.” – Grad F (meeting 1, entries 1‑21)\n\nThe transcript does not provide a more technical specification (e.g., connector type, frequency response, etc.). It simply identifies the device as a wired ear‑plug microphone used by a participant (Jeremy).",
+        "retrieved_sources": [
+            {
+                "meeting_id": "meeting_3",
+                "start_entry": 602,
+                "end_entry": 620
+            },
+            {
+                "meeting_id": "meeting_30",
+                "start_entry": 554,
+                "end_entry": 556
+            },
+            {
+                "meeting_id": "meeting_20",
+                "start_entry": 404,
+                "end_entry": 422
+            },
+            {
+                "meeting_id": "meeting_1",
+                "start_entry": 1,
+                "end_entry": 21
+            },
+            {
+                "meeting_id": "meeting_30",
+                "start_entry": 540,
+                "end_entry": 551
+            },
+            {
+                "meeting_id": "meeting_1",
+                "start_entry": 727,
+                "end_entry": 748
+            },
+            {
+                "meeting_id": "meeting_32",
+                "start_entry": 174,
+                "end_entry": 174
+            },
+            {
+                "meeting_id": "meeting_10",
+                "start_entry": 309,
+                "end_entry": 314
+            },
+            {
+                "meeting_id": "meeting_20",
+                "start_entry": 391,
+                "end_entry": 403
+            },
+            {
+                "meeting_id": "meeting_12",
+                "start_entry": 716,
+                "end_entry": 730
+            }
+        ],
+        "evaluation": {
+            "faithfulness": 4,
+            "citation_accuracy": 5,
+            "answer_relevance": 5,
+            "abstention_quality": true,
+            "unsupported_claims": [
+                "The microphone is described as 'small' (not directly supported by the evidence)."
+            ],
+            "citation_issues": [],
+            "explanation": "The answer accurately reflects the evidence that the device is an ear‑plug microphone, wired, old‑school, and has an acceptable signal level. It cites the correct meeting ID and entry range. The only claim not directly supported is that the microphone is 'small', which is implied but not explicitly stated in the transcript."
+        }
+    },
+    {
+        "question": "What was the exact budget approved for the meeting?",
+        "generated_answer": "The transcripts provided do not contain any statement giving an exact budget that was approved for a meeting.  \n\n- **Meeting 5 (meeting_8, entries 260‑267)** mentions a “literally three hundred million dollar” program and notes that the state budget has not yet been approved, but it does not specify an approved budget amount for the meeting itself.  \n- None of the other meeting transcripts (meeting_1, meeting_10, meeting_17, meeting_34, meeting_11, meeting_28, meeting_39) include any reference to a meeting budget or an approved amount.\n\nTherefore, the transcripts do not provide enough information to answer the question.",
+        "retrieved_sources": [
+            {
+                "meeting_id": "meeting_1",
+                "start_entry": 865,
+                "end_entry": 868
+            },
+            {
+                "meeting_id": "meeting_10",
+                "start_entry": 1,
+                "end_entry": 24
+            },
+            {
+                "meeting_id": "meeting_17",
+                "start_entry": 283,
+                "end_entry": 290
+            },
+            {
+                "meeting_id": "meeting_34",
+                "start_entry": 280,
+                "end_entry": 307
+            },
+            {
+                "meeting_id": "meeting_8",
+                "start_entry": 260,
+                "end_entry": 267
+            },
+            {
+                "meeting_id": "meeting_1",
+                "start_entry": 855,
+                "end_entry": 864
+            },
+            {
+                "meeting_id": "meeting_37",
+                "start_entry": 109,
+                "end_entry": 116
+            },
+            {
+                "meeting_id": "meeting_11",
+                "start_entry": 1,
+                "end_entry": 16
+            },
+            {
+                "meeting_id": "meeting_28",
+                "start_entry": 361,
+                "end_entry": 377
+            },
+            {
+                "meeting_id": "meeting_39",
+                "start_entry": 15,
+                "end_entry": 18
+            }
+        ],
+        "evaluation": {
+            "faithfulness": 5,
+            "citation_accuracy": 5,
+            "answer_relevance": 5,
+            "abstention_quality": true,
+            "unsupported_claims": [],
+            "citation_issues": [],
+            "explanation": "The answer accurately states that the transcripts contain no exact budget approval, citing meeting_8 entries 260‑267 which mention a program but not an approved budget, and correctly notes that the other provided transcripts lack any budget reference. All cited meeting IDs and entry ranges exist in the retrieved evidence and support the claims. The answer addresses the user’s question by acknowledging insufficient evidence."
+        }
+    },
+    {
+        "question": "What is an ear-plug microphone?",
+        "generated_answer": "",
+        "retrieved_sources": [
+            {
+                "meeting_id": "meeting_3",
+                "start_entry": 602,
+                "end_entry": 620
+            },
+            {
+                "meeting_id": "meeting_30",
+                "start_entry": 554,
+                "end_entry": 556
+            },
+            {
+                "meeting_id": "meeting_20",
+                "start_entry": 404,
+                "end_entry": 422
+            },
+            {
+                "meeting_id": "meeting_1",
+                "start_entry": 1,
+                "end_entry": 21
+            },
+            {
+                "meeting_id": "meeting_30",
+                "start_entry": 540,
+                "end_entry": 551
+            },
+            {
+                "meeting_id": "meeting_1",
+                "start_entry": 727,
+                "end_entry": 748
+            },
+            {
+                "meeting_id": "meeting_32",
+                "start_entry": 174,
+                "end_entry": 174
+            },
+            {
+                "meeting_id": "meeting_10",
+                "start_entry": 309,
+                "end_entry": 314
+            },
+            {
+                "meeting_id": "meeting_20",
+                "start_entry": 391,
+                "end_entry": 403
+            },
+            {
+                "meeting_id": "meeting_12",
+                "start_entry": 716,
+                "end_entry": 730
+            }
+        ],
+        "evaluation": {
+            "faithfulness": 5,
+            "citation_accuracy": 1,
+            "answer_relevance": 1,
+            "abstention_quality": false,
+            "unsupported_claims": [],
+            "citation_issues": [],
+            "explanation": "The generated answer is empty, so it contains no factual claims and therefore cannot be contradicted by the evidence, giving it a perfect faithfulness score. However, it does not address the user's question, so answer relevance is low. Because there are no citations, citation accuracy is scored at the minimum. The assistant neither refuses nor provides an answer, so abstention quality is false."
+        }
+    },
+    {
+        "question": "What is an ear-plug microphone?",
+        "generated_answer": "An **ear‑plug microphone** is a small, wired microphone that fits into the ear. In the meeting transcript, Grad F identifies it as “the ear‑plug mike,” and Postdoc A confirms it is an ear‑plug. Professor B notes it is wired (not wireless) and that it is an “old‑school” device with a signal level that is acceptable.  \n\n*Source: meeting_1, transcript entries 1‑21.*",
+        "retrieved_sources": [
+            {
+                "meeting_id": "meeting_3",
+                "start_entry": 602,
+                "end_entry": 620
+            },
+            {
+                "meeting_id": "meeting_30",
+                "start_entry": 554,
+                "end_entry": 556
+            },
+            {
+                "meeting_id": "meeting_20",
+                "start_entry": 404,
+                "end_entry": 422
+            },
+            {
+                "meeting_id": "meeting_1",
+                "start_entry": 1,
+                "end_entry": 21
+            },
+            {
+                "meeting_id": "meeting_30",
+                "start_entry": 540,
+                "end_entry": 551
+            },
+            {
+                "meeting_id": "meeting_1",
+                "start_entry": 727,
+                "end_entry": 748
+            },
+            {
+                "meeting_id": "meeting_32",
+                "start_entry": 174,
+                "end_entry": 174
+            },
+            {
+                "meeting_id": "meeting_10",
+                "start_entry": 309,
+                "end_entry": 314
+            },
+            {
+                "meeting_id": "meeting_20",
+                "start_entry": 391,
+                "end_entry": 403
+            },
+            {
+                "meeting_id": "meeting_12",
+                "start_entry": 716,
+                "end_entry": 730
+            }
+        ],
+        "evaluation": {
+            "faithfulness": 4,
+            "citation_accuracy": 2,
+            "answer_relevance": 5,
+            "abstention_quality": true,
+            "unsupported_claims": [
+                "An ear‑plug microphone is a small microphone."
+            ],
+            "citation_issues": [
+                "No transcript entry range citation found."
+            ],
+            "explanation": "The answer correctly cites meeting_1 entries 1‑21, which contain the relevant statements about the ear‑plug microphone being wired, old‑school, and having an acceptable signal level. All claims except the assertion that it is \"small\" are directly supported by the retrieved evidence. The citation is accurate and the answer addresses the question.",
+            "programmatic_citation_check": {
+                "valid": false,
+                "issues": [
+                    "No transcript entry range citation found."
+                ]
+            }
+        }
+    },
+    {
+        "question": "what is an earplug microphone ?",
+        "generated_answer": "An “ear‑plug microphone” is a small microphone that is worn in the ear (like an ear‑plug).  In the meeting it was described as a wired device that Jeremy was wearing, and it was noted to be a fairly good microphone in terms of signal level, though the quality was not fully confirmed【meeting_1:1-21】.",
+        "retrieved_sources": [
+            {
+                "meeting_id": "meeting_30",
+                "start_entry": 540,
+                "end_entry": 551
+            },
+            {
+                "meeting_id": "meeting_3",
+                "start_entry": 602,
+                "end_entry": 620
+            },
+            {
+                "meeting_id": "meeting_30",
+                "start_entry": 554,
+                "end_entry": 556
+            },
+            {
+                "meeting_id": "meeting_1",
+                "start_entry": 1,
+                "end_entry": 21
+            },
+            {
+                "meeting_id": "meeting_28",
+                "start_entry": 1468,
+                "end_entry": 1482
+            },
+            {
+                "meeting_id": "meeting_10",
+                "start_entry": 309,
+                "end_entry": 314
+            },
+            {
+                "meeting_id": "meeting_32",
+                "start_entry": 174,
+                "end_entry": 174
+            },
+            {
+                "meeting_id": "meeting_1",
+                "start_entry": 727,
+                "end_entry": 748
+            },
+            {
+                "meeting_id": "meeting_20",
+                "start_entry": 404,
+                "end_entry": 422
+            },
+            {
+                "meeting_id": "meeting_29",
+                "start_entry": 136,
+                "end_entry": 148
+            }
+        ],
+        "evaluation": {
+            "faithfulness": 5,
+            "citation_accuracy": 2,
+            "answer_relevance": 5,
+            "abstention_quality": true,
+            "unsupported_claims": [],
+            "citation_issues": [
+                "No transcript entry range citation found."
+            ],
+            "explanation": "The answer accurately reflects the information in the retrieved transcript: it identifies the device as an ear‑plug microphone worn by Jeremy, notes it is wired, and mentions that it is fairly good in signal level but quality is uncertain. The citation matches the source and entry range provided.",
+            "programmatic_citation_check": {
+                "valid": false,
+                "issues": [
+                    "No transcript entry range citation found."
+                ]
+            }
+        }
+    },
+    {
+        "question": "What is an ear-plug microphone?",
+        "generated_answer": "An ear‑plug microphone is a small microphone that plugs into the ear and is worn like an earplug. In the meeting transcript, Grad F identifies the device Jeremy is wearing as “the ear‑plug mike” and notes that it is wired (not wireless) and considered an “old‑school” type of microphone with an acceptable signal level.  \n\n*Source: meeting_1, transcript entries 1‑21*",
+        "retrieved_sources": [
+            {
+                "meeting_id": "meeting_3",
+                "start_entry": 602,
+                "end_entry": 620
+            },
+            {
+                "meeting_id": "meeting_30",
+                "start_entry": 554,
+                "end_entry": 556
+            },
+            {
+                "meeting_id": "meeting_20",
+                "start_entry": 404,
+                "end_entry": 422
+            },
+            {
+                "meeting_id": "meeting_1",
+                "start_entry": 1,
+                "end_entry": 21
+            },
+            {
+                "meeting_id": "meeting_30",
+                "start_entry": 540,
+                "end_entry": 551
+            },
+            {
+                "meeting_id": "meeting_1",
+                "start_entry": 727,
+                "end_entry": 748
+            },
+            {
+                "meeting_id": "meeting_32",
+                "start_entry": 174,
+                "end_entry": 174
+            },
+            {
+                "meeting_id": "meeting_10",
+                "start_entry": 309,
+                "end_entry": 314
+            },
+            {
+                "meeting_id": "meeting_20",
+                "start_entry": 391,
+                "end_entry": 403
+            },
+            {
+                "meeting_id": "meeting_12",
+                "start_entry": 716,
+                "end_entry": 730
+            }
+        ],
+        "evaluation": {
+            "faithfulness": 3,
+            "citation_accuracy": 2,
+            "answer_relevance": 5,
+            "abstention_quality": true,
+            "unsupported_claims": [
+                "An ear‑plug microphone is a small microphone that plugs into the ear and is worn like an earplug."
+            ],
+            "citation_issues": [
+                "No transcript entry range citation found."
+            ],
+            "explanation": "The answer correctly cites meeting_1 entries 1‑21 for the wired, old‑school, and signal‑level information, but it adds a description of the microphone as \"small\" and \"worn like an earplug\" that is not explicitly stated in the retrieved transcript. The citation is accurate, the answer is relevant, and it appropriately answers the question rather than refusing.",
+            "programmatic_citation_check": {
+                "valid": false,
+                "issues": [
+                    "No transcript entry range citation found."
+                ]
+            }
+        }
+    },
+    {
+        "question": "What was discussed about the digits data?",
+        "generated_answer": "**What was discussed about the digits data**\n\n* **Structure and generation** – The groupings of digit strings were examined (two‑, three‑, or four‑digit groups, with random selection of groups and numbers).  The team noted that the patterns were intentionally made to avoid obvious regularities (meeting_16:168‑181).  \n* **Comparison to TI‑digits** – The digits data were compared to the TI‑digits corpus; the goal was to use the same recognizer on both and to evaluate how well the recognizer performed on the new data (meeting_16:168‑181; meeting_3:19‑28).  \n* **Reading instructions** – Participants discussed how to instruct speakers to read the digits (e.g., “read them as single digits” vs. “read them as numbers”), and how to handle ambiguities such as “O” vs. “zero” (meeting_16:56‑70).  \n* **Prosody and chunking** – The effect of grouping on prosody was explored; writing digits as numbers (e.g., “sixty‑one, sixty‑two”) was found to elicit phone‑number‑like readings, whereas writing them as individual digits produced more natural chunking (meeting_16:27‑33; meeting_35:134‑153).  \n* **Training and adaptation data** – The need for training data from the new digit set was highlighted, especially given different microphones and recording conditions (meeting_16:168‑181; meeting_16:71‑82).  \n* **Forced alignment and cleaning** – The feasibility of using forced alignment to locate digit utterances and to produce a clean set of digit recordings was discussed, noting that speakers sometimes correct themselves and that alignment alone may not be sufficient (meeting_4:173‑182).  \n* **Noise and realistic conditions** – The digits recordings were part of a realistic database with real background noise; training was planned on close‑talking data and testing on distant‑talking data (meeting_41:131‑139).  \n\nThese points collectively outline how the digits data were planned, collected, and intended to be used for training and evaluating speech recognizers.",
+        "retrieved_sources": [
+            {
+                "meeting_id": "meeting_16",
+                "start_entry": 168,
+                "end_entry": 181
+            },
+            {
+                "meeting_id": "meeting_16",
+                "start_entry": 56,
+                "end_entry": 70
+            },
+            {
+                "meeting_id": "meeting_3",
+                "start_entry": 19,
+                "end_entry": 28
+            },
+            {
+                "meeting_id": "meeting_16",
+                "start_entry": 27,
+                "end_entry": 33
+            },
+            {
+                "meeting_id": "meeting_32",
+                "start_entry": 17,
+                "end_entry": 19
+            },
+            {
+                "meeting_id": "meeting_35",
+                "start_entry": 134,
+                "end_entry": 153
+            },
+            {
+                "meeting_id": "meeting_16",
+                "start_entry": 71,
+                "end_entry": 82
+            },
+            {
+                "meeting_id": "meeting_4",
+                "start_entry": 173,
+                "end_entry": 182
+            },
+            {
+                "meeting_id": "meeting_21",
+                "start_entry": 755,
+                "end_entry": 764
+            },
+            {
+                "meeting_id": "meeting_41",
+                "start_entry": 131,
+                "end_entry": 139
+            }
+        ],
+        "evaluation": {
+            "faithfulness": 5,
+            "citation_accuracy": 2,
+            "answer_relevance": 5,
+            "abstention_quality": true,
+            "unsupported_claims": [],
+            "citation_issues": [
+                "No transcript entry range citation found."
+            ],
+            "explanation": "All factual claims in the answer are directly supported by the retrieved evidence, and every cited meeting ID and entry range exists in the evidence and backs the associated claim.",
+            "programmatic_citation_check": {
+                "valid": false,
+                "issues": [
+                    "No transcript entry range citation found."
+                ]
+            }
+        }
+    },
+    {
+        "question": "What was Jeremy wearing?",
+        "generated_answer": "The retrieved excerpts do not contain any information about what Jeremy was wearing.",
+        "retrieved_sources": [
+            {
+                "meeting_id": "meeting_37",
+                "start_entry": 793,
+                "end_entry": 811
+            },
+            {
+                "meeting_id": "meeting_23",
+                "start_entry": 504,
+                "end_entry": 525
+            },
+            {
+                "meeting_id": "meeting_5",
+                "start_entry": 76,
+                "end_entry": 99
+            },
+            {
+                "meeting_id": "meeting_16",
+                "start_entry": 390,
+                "end_entry": 406
+            },
+            {
+                "meeting_id": "meeting_37",
+                "start_entry": 830,
+                "end_entry": 849
+            },
+            {
+                "meeting_id": "meeting_11",
+                "start_entry": 617,
+                "end_entry": 631
+            },
+            {
+                "meeting_id": "meeting_10",
+                "start_entry": 121,
+                "end_entry": 137
+            },
+            {
+                "meeting_id": "meeting_37",
+                "start_entry": 850,
+                "end_entry": 865
+            },
+            {
+                "meeting_id": "meeting_20",
+                "start_entry": 391,
+                "end_entry": 403
+            },
+            {
+                "meeting_id": "meeting_38",
+                "start_entry": 257,
+                "end_entry": 257
+            }
+        ],
+        "evaluation": {
+            "faithfulness": 5,
+            "citation_accuracy": 1,
+            "answer_relevance": 5,
+            "abstention_quality": true,
+            "unsupported_claims": [],
+            "citation_issues": [
+                "No meeting ID citation found.",
+                "No transcript entry range citation found."
+            ],
+            "explanation": "The answer correctly states that the retrieved excerpts contain no information about Jeremy's attire, which is supported by the absence of any mention of Jeremy in the provided evidence. No citations were provided, so citation_accuracy is 1. The answer directly addresses the user's question, so answer_relevance is 5. The refusal to provide an answer due to lack of evidence is appropriate, making abstention_quality true.",
+            "programmatic_citation_check": {
+                "valid": false,
+                "issues": [
+                    "No meeting ID citation found.",
+                    "No transcript entry range citation found."
+                ]
+            }
+        }
+    },
+    {
+        "question": "What was the exact budget approved for the meeting?",
+        "generated_answer": "The retrieved excerpts do not contain any statement of an approved budget for the meeting. In the only passage that mentions a budget (meeting_8, entries 260‑267), it notes that the State of California has not yet approved the budget, not that a specific amount was approved. Therefore, the exact budget approved for the meeting is not provided in the supplied transcript excerpts.",
+        "retrieved_sources": [
+            {
+                "meeting_id": "meeting_1",
+                "start_entry": 865,
+                "end_entry": 868
+            },
+            {
+                "meeting_id": "meeting_10",
+                "start_entry": 1,
+                "end_entry": 24
+            },
+            {
+                "meeting_id": "meeting_17",
+                "start_entry": 283,
+                "end_entry": 290
+            },
+            {
+                "meeting_id": "meeting_34",
+                "start_entry": 280,
+                "end_entry": 307
+            },
+            {
+                "meeting_id": "meeting_8",
+                "start_entry": 260,
+                "end_entry": 267
+            },
+            {
+                "meeting_id": "meeting_1",
+                "start_entry": 855,
+                "end_entry": 864
+            },
+            {
+                "meeting_id": "meeting_37",
+                "start_entry": 109,
+                "end_entry": 116
+            },
+            {
+                "meeting_id": "meeting_11",
+                "start_entry": 1,
+                "end_entry": 16
+            },
+            {
+                "meeting_id": "meeting_28",
+                "start_entry": 361,
+                "end_entry": 377
+            },
+            {
+                "meeting_id": "meeting_39",
+                "start_entry": 15,
+                "end_entry": 18
+            }
+        ],
+        "evaluation": {
+            "faithfulness": 5,
+            "citation_accuracy": 1,
+            "answer_relevance": 5,
+            "abstention_quality": true,
+            "unsupported_claims": [],
+            "citation_issues": [
+                "No transcript entry range citation found."
+            ],
+            "explanation": "The answer correctly states that no approved budget is mentioned in the retrieved excerpts, which is supported by the evidence from meeting_8. It does not make any unsupported claims. However, it provides no citations, so citation accuracy is scored low. The answer directly addresses the user's question and appropriately refuses to provide a budget when evidence is lacking.",
+            "programmatic_citation_check": {
+                "valid": false,
+                "issues": [
+                    "No transcript entry range citation found."
+                ]
+            }
+        }
+    },
+    {
+        "question": "Summarize the main discussion in the meeting.",
+        "generated_answer": "The meeting’s main focus was on setting the agenda and introducing a new participant, Don.  The group discussed the need for better audio quality, specifically a wish‑list item for good‑quality close‑talking microphones for each speaker.  (meeting_10, transcript entries 1‑24)",
+        "retrieved_sources": [
+            {
+                "meeting_id": "meeting_10",
+                "start_entry": 1,
+                "end_entry": 24
+            },
+            {
+                "meeting_id": "meeting_28",
+                "start_entry": 361,
+                "end_entry": 377
+            },
+            {
+                "meeting_id": "meeting_36",
+                "start_entry": 372,
+                "end_entry": 395
+            },
+            {
+                "meeting_id": "meeting_36",
+                "start_entry": 308,
+                "end_entry": 311
+            },
+            {
+                "meeting_id": "meeting_36",
+                "start_entry": 331,
+                "end_entry": 344
+            },
+            {
+                "meeting_id": "meeting_36",
+                "start_entry": 1332,
+                "end_entry": 1349
+            },
+            {
+                "meeting_id": "meeting_36",
+                "start_entry": 254,
+                "end_entry": 268
+            },
+            {
+                "meeting_id": "meeting_37",
+                "start_entry": 109,
+                "end_entry": 116
+            },
+            {
+                "meeting_id": "meeting_26",
+                "start_entry": 567,
+                "end_entry": 595
+            },
+            {
+                "meeting_id": "meeting_36",
+                "start_entry": 826,
+                "end_entry": 843
+            }
+        ],
+        "evaluation": {
+            "faithfulness": 5,
+            "citation_accuracy": 2,
+            "answer_relevance": 5,
+            "abstention_quality": true,
+            "unsupported_claims": [],
+            "citation_issues": [
+                "No transcript entry range citation found."
+            ],
+            "explanation": "The generated answer accurately reflects the content of the retrieved transcript (meeting_10, entries 1‑24), citing agenda setting, introduction of Don, and the wish‑list for close‑talking microphones. All claims are directly supported by the evidence, the citation matches the source, and the answer addresses the user’s request to summarize the main discussion.",
+            "programmatic_citation_check": {
+                "valid": false,
+                "issues": [
+                    "No transcript entry range citation found."
+                ]
+            }
+        }
+    }
+]
